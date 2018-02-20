@@ -1,6 +1,6 @@
 ## Week 3 - Data-centric Apps (21h)
 
-_!NB:_
+_!NB: Page numbers refer to the Qt QML Edition Slide Set!_
 
 ### List model manipulation (P0 | 2h)
 
