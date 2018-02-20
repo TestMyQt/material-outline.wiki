@@ -1,4 +1,4 @@
-## Week 1 - Qt essentials
+## Week 1 - Qt essentials (18,5h)
 
 ### QDebug - Hello World (P0 | 0,5h)  
 
