@@ -2,7 +2,11 @@
 
 ### JS Workers
 
+_Objective: Worker limitation_
+
 ### List Manipulation
+
+_Objective: Worker use case_
 
 ### QtConcurrent
 
@@ -12,9 +16,13 @@
 
 ### Thread Affinity
 
+_Objective: Right way to handle threads_
+
 ### Sync/Mutual Exclusion
 
 ### Thread Cleanup
+
+_Objective: Good practices_
 
 ### Inter-Thread Communication
 
