@@ -20,6 +20,8 @@ _Objective: Deriving good types for QML_
 
 ### QPainter (P1 | 3h)
 
+* http://wiki.qt.io/How_to_use_QPainter
+
 ### Custom Painted Items (P1 | 3h)
 
 ### Scene Graph Item (P1 | 3h)
