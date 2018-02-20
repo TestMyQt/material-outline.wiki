@@ -1,23 +1,23 @@
 ## Week 6 - Application Engine (21h)
 
-### Plugins
+### Plugins (P1 | 2h)
 
-### XML and JSON Handling
+### XML and JSON Handling (P1 | 2h)
 
-### Networking
+### Networking (P1 | 2h)
 
-### Bluetooth?
+### Bluetooth? (P2 | ?h)
 
-### Sensors
+### Sensors (P2 | 2h)
 
-### Maps Routing
+### Maps Routing (P1 | 3h)
 
-### Media Player
+### Media Player (P1 | 1h)
 
-### Subtitles
+### Subtitles (P2 | 2h)
 
-### SQL Databases
+### SQL Databases (P2 | 2h)
 
-### Webengine
+### Webengine (P1 | 2h)
 
-### Hybrid Apps
+### Hybrid Apps (P1 | 3h)
