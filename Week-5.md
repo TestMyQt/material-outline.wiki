@@ -1,4 +1,4 @@
-## Week 5 (Inter-Process Communications and Multitasking)
+## Week 5 - Inter-Process Communications and Multitasking (21h)
 
 ### JS Workers
 
