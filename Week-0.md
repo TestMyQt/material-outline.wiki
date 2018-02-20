@@ -76,7 +76,7 @@ How do logging messages and alerts work?
 
 ### Course contact channels
 
-How do I get help during the course?
+How do I get help during the course?  
 Where do I find the right help for my particular issue?
 
 * Technical problems with the course assignments
