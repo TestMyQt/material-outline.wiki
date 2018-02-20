@@ -1,6 +1,6 @@
 Here are our plans and outlines for the Qt Mooc course materials.
 
-[Week 0](https://github.com/TestMyQt/material-outline/wiki/Week-0)
+[Week 0](https://github.com/TestMyQt/material-outline/wiki/Week-0)  
 Week 1  
 Week 2  
 Week 3  
