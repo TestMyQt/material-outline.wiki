@@ -26,7 +26,7 @@ What is Qmake?
 (What is QBS?)  
 Where can I find documentation?  
 
-* http://Docs.qt.io
+* http://doc.qt.io
 * http://wiki.qt.io
 
 What are .pro files?  
