@@ -18,6 +18,8 @@ _Objective: Right way of doing registratoin_
 
 _Objective: Deriving good types for QML_
 
+* http://wiki.qt.io/How_to_Use_a_Custom_Class_in_C%2B%2B_Model_and_QML_View
+
 ### QPainter (P1 | 3h)
 
 * http://wiki.qt.io/How_to_use_QPainter
