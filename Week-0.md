@@ -1,5 +1,3 @@
-## Week 0 (Introduction)
-
 _The purpose of this documentation is to familiarize the student with how the Qt Mooc course works.  
 We will introduce the planned workflow as well as the tools and materials of the course.  
 After reading this documentation we expect the student to have correctly set up their working environment (Qt Creator, TMC) (Linux/Windows/Macintosh).    
@@ -7,3 +5,84 @@ We also expect the student to have a sufficient understanding of Qt Coding conve
 We will include the available channels to ask for help (messenger/irc/telegram/pastebin) and instructions on how and when to use them._  
 
 _Our goal is to present the student with the relevant information for them to be able to smoothly proceed into Week 1 and start working on the course._
+
+## Week 0 (Introduction)
+
+### Qt
+
+What is Qt?  
+What is the Qt Company?  
+
+### This course
+
+What is this course?  
+Why is this course?  
+What are the goals of this course?  
+
+### Course tools
+
+What is Qt Creator?  
+What is Qmake?  
+(What is QBS?)  
+Where can I find documentation?  
+
+* http://Docs.qt.io
+* http://wiki.qt.io
+
+What are .pro files?  
+What is TMC?  
+(What are kits?)  
+
+### Setting up the working environment
+
+How do I set up my working environment?
+
+_Here we want to include sufficient instructions for the student to effortlessly set up their working environment (Linux/Windows/Macintosh). This part of the documentation could possibly benefit from being tested on actual people once it's done._
+
+**Qt Creator**
+
+* https://download.qt.io/
+* http://doc.qt.io/qt-5/gettingstarted.html
+
+**Qt TMC plugin**
+
+_Placeholder for for download link to where the Qt TMC plugin is being distributed._
+
+* https://github.com/TestMyQt/Qt-CreatorTMC/wiki/User-guide:-Setting-up-your-workspace-and-getting-started
+
+_The documentation above will need to be updated if/once the TMC plugin transitions from using `TMC-cli` to `autotest`._
+
+### Working on the Qt MOOC course
+
+How should I write my code (coding conventions)?
+
+* https://wiki.qt.io/Qt_Coding_Style
+* https://wiki.qt.io/Coding_Conventions
+
+How do I use includes?  
+How do logging messages and alerts work?
+
+### Course contact channels
+
+How do I get help during the course?
+
+* Technical problems with the course
+* Difficulties in figuring out assignments
+* Stuck on code that doesn't work
+* Technical problems with the course tools
+* Technical problems with Qt/Qt Creator
+* Problems/difficulties in making the course tools work (WE WANT TO PREVENT AS MUCH AS POSSIBLE OF THIS INSTANCE OF A PROBLEM)
+
+_Here we will list all the possible contact channels a student may need with possible problems regarding the course.  
+We will also introduce pastebin as we are planning on using pastebin as a mean of displaying your code to peers when asking for help._
+
+_The general idea is that the course would have a contact channel where students enrolled on the course can ask for help.  
+Pastebin functionality should be implemented in a manner so that a student can copy their code and easily present it on messenger/telegram/irc). Which contact channel the course will be using needs to be figured out at some point._
+
+_(Do we include the contact channels from "Finding the answers" slide from Qt Essentials slide set?)_
+
+### F.A.Q
+
+TBA
+
+
