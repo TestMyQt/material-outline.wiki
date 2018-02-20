@@ -1,33 +1,33 @@
 ## Week 5 - Inter-Process Communications and Multitasking (21h)
 
-### JS Workers
+### JS Workers (P2 | 1h)
 
 _Objective: Worker limitation_
 
-### List Manipulation
+### List Manipulation (P2 | 1h)
 
 _Objective: Worker use case_
 
-### QtConcurrent
+### QtConcurrent (P1 | 2h)
 
-### Container Manipulation with QtConcurrent
+### Container Manipulation with QtConcurrent (P1 | 2h)
 
-### QRunnable
+### QRunnable (P1 | 2h)
 
-### Thread Affinity
+### Thread Affinity (P0 |3h)
 
 _Objective: Right way to handle threads_
 
-### Sync/Mutual Exclusion
+### Sync/Mutual Exclusion (P0 | 2h)
 
-### Thread Cleanup
+### Thread Cleanup (P0 | 2h)
 
 _Objective: Good practices_
 
-### Inter-Thread Communication
+### Inter-Thread Communication (P0 | 1h)
 
-### IPC Shared Memory
+### IPC Shared Memory (P1 | 2h)
 
-### IPC File Watcher
+### IPC File Watcher (P2 | 1h)
 
-### IPC: Remote Objects
+### IPC: Remote Objects (P1 | 2h)
