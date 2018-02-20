@@ -46,7 +46,7 @@ _Here we want to include sufficient instructions for the student to effortlessly
 
 **Qt TMC plugin**
 
-_Placeholder for for download link to where the Qt TMC plugin is being distributed._
+_Placeholder for download link to where the Qt TMC plugin is being distributed from._
 
 * https://github.com/TestMyQt/Qt-CreatorTMC/wiki/User-guide:-Setting-up-your-workspace-and-getting-started
 
