@@ -1,25 +1,25 @@
 ## Week 4 - C++ and QML (20h)
 
-### Context Properties
+### Context Properties (P0 | 1h)
 
 _Objective: How to communicate between C++ and QML_
 
-### Context Objects
+### Context Objects (P0 | 1h)
 
-### Calling QML from C++ and vice versa
+### Calling QML from C++ and vice versa (P0 | 3h)
 
-### Registration
+### Registration (P0 | 1h)
 
-### QML Plugins
+### QML Plugins (P0 | 2h)
 
 _Objective: Right way of doing registratoin_
 
-### Custom QObjects
+### Custom QObjects (P0 | 3h)
 
 _Objective: Deriving good types for QML_
 
-### QPainter
+### QPainter (P1 | 3h)
 
-### Custom Painted Items
+### Custom Painted Items (P1 | 3h)
 
-### Scene Graph Item
+### Scene Graph Item (P1 | 3h)
