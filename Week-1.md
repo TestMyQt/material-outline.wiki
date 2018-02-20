@@ -8,6 +8,7 @@ _Objective: Being able to build and run a trivial program_
 
 * Pages: 38
 * http://wiki.qt.io/Basic_Qt_Programming_Tutorial
+* http://wiki.qt.io/Getting_Started_on_the_Commandline
 
 ### QString, QStringLiteral, Value Types (P0 | 1h)
 
