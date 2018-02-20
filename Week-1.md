@@ -1,6 +1,6 @@
 ## Week 1 - Qt essentials (18,5h)
 
-_!NB: Page numbers refer to the Qt Essentials Slide Set!_
+_!NB: Page numbers refer to the Qt Essentials Edition Slide Set!_
 
 ### QDebug - Hello World (P0 | 0,5h)  
 
