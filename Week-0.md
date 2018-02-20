@@ -66,12 +66,12 @@ How do logging messages and alerts work?
 
 How do I get help during the course?
 
-* Technical problems with the course
+* Technical problems with the course assignments
 * Difficulties in figuring out assignments
 * Stuck on code that doesn't work
 * Technical problems with the course tools
 * Technical problems with Qt/Qt Creator
-* Problems/difficulties in making the course tools work (WE WANT TO PREVENT AS MUCH AS POSSIBLE OF THIS INSTANCE OF A PROBLEM)
+* Problems/difficulties in making the course tools work before proceeding into Week 1 (WE WANT TO PREVENT AS MUCH AS POSSIBLE OF THIS INSTANCE OF A PROBLEM)
 
 _Here we will list all the possible contact channels a student may need with possible problems regarding the course.  
 We will also introduce pastebin as we are planning on using pastebin as a mean of displaying your code to peers when asking for help._
