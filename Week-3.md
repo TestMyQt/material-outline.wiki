@@ -1,5 +1,7 @@
 ## Week 3 - Data-centric Apps (21h)
 
+_!NB:_
+
 ### List model manipulation (P0 | 2h)
 
 _Objective: Basic QML model and JS manipulation_
