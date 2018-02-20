@@ -10,6 +10,8 @@
 
 ### Standard Item Model
 
+### Custom Table Model
+
 ### Basic Delegate
 
 ### Grid vs TableView
@@ -19,5 +21,3 @@
 ### Charts
 
 ### Data Visualization
-
-### Custom Table Model
