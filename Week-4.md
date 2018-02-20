@@ -1,4 +1,4 @@
-## Week 4 (C++ and QML)
+## Week 4 - C++ and QML (20h)
 
 ### Context Properties
 
