@@ -6,7 +6,7 @@ We will include the available channels to ask for help (messenger/irc/telegram/p
 
 _Our goal is to present the student with the relevant information for them to be able to smoothly proceed into Week 1 and start working on the course._
 
-## Week 0 (Introduction)
+## Week 0 - Introduction
 
 ### Qt
 
