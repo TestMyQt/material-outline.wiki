@@ -35,14 +35,16 @@ What is Qmake?
 
 * http://doc.qt.io/qt-5/qmake-manual.html
 
+What are .pro files?  
+What is TMC?  
+(What are kits?)  
+Where can I find the course material?  
+Where can I find the course exercises?  
 Where can I find documentation?  
 
 * http://doc.qt.io
 * http://wiki.qt.io
 
-What are .pro files?  
-What is TMC?  
-(What are kits?)  
 
 ### Setting up the working environment
 
@@ -65,6 +67,8 @@ _The documentation above will need to be updated if/once the client side TMC plu
 
 ### Working on the Qt MOOC course
 
+How do I complete assignments?  
+How do I get credit for this course?  
 How should I write my code (coding conventions)?  
 Why adhere to coding conventions?
 
