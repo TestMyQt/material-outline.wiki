@@ -1,4 +1,4 @@
-## Week 2 (Qt Quick UI:s) (31,5h)
+## Qt Quick UI:s (31,5h)
 
 ### QML Hello World (P0 | 0,5h)
 
