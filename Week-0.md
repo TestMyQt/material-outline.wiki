@@ -64,7 +64,7 @@ _The documentation above will need to be updated if/once the client side TMC plu
 
 ### Working on the Qt MOOC course
 
-How should I write my code (coding conventions)?
+How should I write my code (coding conventions)?  
 Why adhere to coding conventions?
 
 * https://wiki.qt.io/Qt_Coding_Style
