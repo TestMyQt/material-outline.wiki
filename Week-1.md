@@ -1,51 +1,81 @@
 ## Week 1 - Qt essentials (18,5h)
 
+_!NB: Page numbers refer to the Qt Essentials Slide Set!_
+
 ### QDebug - Hello World (P0 | 0,5h)  
 
 _Objective: Being able to build and run a trivial program_
+
+* Pages: 38
 
 ### QString, QStringLiteral, Value Types (P0 | 1h)
 
 _Objective: Basic String manipulation_
 
+* Pages: 113-123, 90-108
+
 ### Item Containers (P2 | 2h)
 
 _Objective: Adding, iterating, manipulating data in some containers_
+
+* Pages: 133
 
 ### QObject - Subclassing (P0 | 1h)
 
 _Objective: Custom QObjects with properties, enums_
 
+* Pages: ??
+
 ### Parent-Child relationship (P0 | 0,5h)  
 
 _Objective: Qt memory management_
 
+* Pages: 49
+
 ### Object communicating: Signals & Slots (P0 | 1h)  
   _Objective:_
+
+* Pages: 58 ->
 
 ### Object communicating: Queued Connections (P2 | 1h)  
   _Objective: Different to direct connections_
 
+* Pages: ...
+
 ### Object communicating: Event Handlers (P1 | 1h)  
   _Objective:_
+
+* Pages: ...
 
 ### Object communicating: Custom Events (P2 | 1,5h)  
   _Objective: Synthetic events and event handling_
 
+* Pages: -> 88
+
 ### Smart Pointers - QPointer, QScopedPointer (P1 | 1h)
+
+* Pages: 54
 
 ### Shared Pointers (P2 | 2h)
 
 _Objective: Inter-Thread memory management_
 
+* Pages: 54?
+
 ### Custom Value Types (P0 | 2h)
 
 _Objective: Value types vs Identity types_
+
+* Pages: 91 ->
 
 ### Streaming (P2 | 2h)
 
 _Objective: Meta-Object System, File handling_
 
+* Pages: 129, 92?
+
 ### Implicitly Shared Custom Type (P2 | 2h)
 
 _Objective: Qt value type memory management_
+
+* Pages: 102, 91->
