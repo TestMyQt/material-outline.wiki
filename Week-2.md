@@ -1,5 +1,7 @@
 ## Week 2 - Qt Quick UI:s (31,5h)
 
+_!NB: Page numbers refer to the Qt QML Edition Slide Set
+
 ### QML Hello World (P0 | 0,5h)
 
 ### Rectangle, Image, BorderImage, Text (P0 | 2h)
