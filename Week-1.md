@@ -21,6 +21,7 @@ _Objective: Basic String manipulation_
 _Objective: Adding, iterating, manipulating data in some containers_
 
 * Pages: 133
+* http://doc.qt.io/qt-5/containers.html
 
 ### QObject - Subclassing (P0 | 1h)
 
