@@ -21,9 +21,10 @@ What is The Qt Company?
 
 ### This course
 
+Is this a course for beginners?
 What is this course?  
 Why is this course?  
-What are the requirements of enrolling in this course?  
+What are the requirements for enrolling in this course?  
 What do I need to know before enrolling in this course?  
 What are the goals of this course?  
 What is the schedule of this course?  
