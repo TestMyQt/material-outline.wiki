@@ -1,4 +1,4 @@
-## Week 6 - Application engine (21h)
+## Week 6 - Application Engine (21h)
 
 ### Plugins
 
