@@ -23,7 +23,12 @@ What is The Qt Company?
 
 What is this course?  
 Why is this course?  
+What are the requirements of enrolling in this course?  
+What do I need to know before enrolling in this course?  
 What are the goals of this course?  
+What is the schedule of this course?  
+What do I need to do to get credit for completing this course?  
+How do I get credit for this course after completing it?  
 
 ### Course tools
 
@@ -65,10 +70,12 @@ _Placeholder for download link to where the Qt TMC plugin is being distributed f
 
 _The documentation above will need to be updated if/once the client side TMC plugin transitions from using `TMC-cli` to `autotest`._
 
+How do I set up my working environment on my toaster? These instructions aren't helping me out.  
+
 ### Working on the Qt MOOC course
 
+How do I work on this course?  
 How do I complete assignments?  
-How do I get credit for this course?  
 How should I write my code (coding conventions)?  
 Why adhere to coding conventions?
 
