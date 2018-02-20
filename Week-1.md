@@ -7,6 +7,7 @@ _!NB: Page numbers refer to the Qt Essentials Edition Slide Set!_
 _Objective: Being able to build and run a trivial program_
 
 * Pages: 38
+* http://wiki.qt.io/Basic_Qt_Programming_Tutorial
 
 ### QString, QStringLiteral, Value Types (P0 | 1h)
 
@@ -36,6 +37,7 @@ _Objective: Qt memory management_
   _Objective:_
 
 * Pages: 58 ->
+* http://wiki.qt.io/How_to_Use_Signals_and_Slots
 
 ### Object communicating: Queued Connections (P2 | 1h)  
   _Objective: Different to direct connections_
