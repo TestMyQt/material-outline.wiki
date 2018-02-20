@@ -50,7 +50,7 @@ _Placeholder for download link to where the Qt TMC plugin is being distributed f
 
 * https://github.com/TestMyQt/Qt-CreatorTMC/wiki/User-guide:-Setting-up-your-workspace-and-getting-started
 
-_The documentation above will need to be updated if/once the TMC plugin transitions from using `TMC-cli` to `autotest`._
+_The documentation above will need to be updated if/once the client side TMC plugin transitions from using `TMC-cli` to `autotest`._
 
 ### Working on the Qt MOOC course
 
