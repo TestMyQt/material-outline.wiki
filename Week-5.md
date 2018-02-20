@@ -10,6 +10,8 @@ _Objective: Worker use case_
 
 ### QtConcurrent (P1 | 2h)
 
+* http://wiki.qt.io/QtConcurrent
+
 ### Container Manipulation with QtConcurrent (P1 | 2h)
 
 ### QRunnable (P1 | 2h)
