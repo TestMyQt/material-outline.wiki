@@ -28,6 +28,7 @@ _Objective: Adding, iterating, manipulating data in some containers_
 _Objective: Custom QObjects with properties, enums_
 
 * Pages: ??
+* http://doc.qt.io/qt-5/qobject.html
 
 ### Parent-Child relationship (P0 | 0,5h)  
 
