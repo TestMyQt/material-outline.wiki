@@ -11,7 +11,12 @@ _Our goal is to present the student with the relevant information for them to be
 ### Qt
 
 What is Qt?  
-What is the Qt Company?  
+
+* https://www.qt.io/what-is-qt/
+
+What is The Qt Company?  
+
+* https://www1.qt.io/company/
 
 ### This course
 
@@ -22,8 +27,13 @@ What are the goals of this course?
 ### Course tools
 
 What is Qt Creator?  
-What is Qmake?  
-(What is QBS?)  
+
+* http://doc.qt.io/qtcreator/index.html
+
+What is Qmake?
+
+* http://doc.qt.io/qt-5/qmake-manual.html
+
 Where can I find documentation?  
 
 * http://doc.qt.io
