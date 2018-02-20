@@ -1,50 +1,58 @@
-## Week 2 (Qt Quick UI:s)
+## Week 2 (Qt Quick UI:s) (31,5h)
 
-### QML Hello World
+### QML Hello World (P0 | 0,5h)
 
-### Rectangle, Image, BorderImage, Text
+### Rectangle, Image, BorderImage, Text (P0 | 2h)
 
 _Objective: Basic types_
 
-### Key Handling
+### Key Handling (P0 | 2h)
 
-### Mouse Handling
+### Mouse Handling (P0 | 2h)
 
-### Gestures
+### Gestures (P1 | 2h)
 
-### Handlers
+### Handlers (P0 | 3h)
 
-### Positioners
+### Positioners (P1 | 1h)
 
-### Anchors
+### Anchors (P1 | 1h)
 
-### Components: Properties, Signals
+### Components: Properties, Signals (P0 | 2h)
 
 _Objective: Basic component interface_
 
-### Re-usable Components
+### Re-usable Components (P0 | 3h)
 
 _Objective: How to create good, re-usable components_
 
-### Global Object
+### Container Controls (P0 | 1h)
 
 _Objective: Quick controls_
 
-### Property Scope
+### Global Object (P1 | 1h)
+
+_Objective: What is a global object_
+
+### Property Scope (P0 | 2h)
 
 _Objective: Property visibility rules_
 
-### Nested Animations
+### Behaviour (P1 | 1h)
+
+_Objective: Basic animation_
+
+### Nested Animations (P1 | 2h)
 
 _Objective: More complicated animation_
 
-### State Machines
+### State Machines (P1 | 2h)
 
 _Objective: Fluid UI_
 
-### Graphics Effects
+### Graphics Effects (P2 | 1h)
 
 _Objective: Basic ready-made eye candy_
 
-### Basic Particle System: Emitter, Particle
+### Basic Particle System: Emitter, Particle (P2 | 3h)
 
