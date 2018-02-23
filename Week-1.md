@@ -38,6 +38,7 @@ _Objective: Custom QObjects with properties, enums_
 _Objective: Qt memory management_
 
 * Pages: 49
+* http://doc.qt.io/qt-5/objecttrees.html
 
 ### Object communicating: Signals & Slots (P0 | 1h)  
   _Objective:_
