@@ -2,7 +2,7 @@
 
 _!NB: Page numbers refer to the Qt Essentials Edition Slide Set!_
 
-### 1.00 QDebug - Hello World (P0 | 0,5h)  
+### [1.00 QDebug - Hello World](https://github.com/TestMyQt/material-outline/wiki/1.00) (P0 | 0,5h)  
 
 _Objective: Being able to build and run a trivial program_
 
