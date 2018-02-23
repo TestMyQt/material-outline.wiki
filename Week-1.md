@@ -102,6 +102,8 @@ _Objective: Meta-Object System, File handling_
 
 * Pages: 129, 92?
 * d00.en.pdf Ass 06
+* http://doc.qt.io/qt-5/qmetaobject.html#details
+* http://doc.qt.io/qt-5/io-functions.html
 
 ### Implicitly Shared Custom Type (P2 | 2h)
 
