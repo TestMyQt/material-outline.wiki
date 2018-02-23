@@ -15,15 +15,16 @@ _Objective: Being able to build and run a trivial program_
 _Objective: Basic String manipulation_
 
 * Pages: 113-123, 90-108
+* d00.en.pdf Ass 02
 * http://doc.qt.io/qt-5/qstring.html
 * http://doc.qt.io/qt-5/qstring.html#QStringLiteral
-* 
 
 ### Item Containers (P2 | 2h)
 
 _Objective: Adding, iterating, manipulating data in some containers_
 
 * Pages: 133
+* d00.en.pdf Ass 07
 * http://doc.qt.io/qt-5/containers.html
 
 ### QObject - Subclassing (P0 | 1h)
@@ -38,12 +39,14 @@ _Objective: Custom QObjects with properties, enums_
 _Objective: Qt memory management_
 
 * Pages: 49
+* d00.en.pdf Ass 01
 * http://doc.qt.io/qt-5/objecttrees.html
 
 ### Object communicating: Signals & Slots (P0 | 1h)  
   _Objective:_
 
 * Pages: 58 ->
+* d00.en.pdf Ass 03
 * http://wiki.qt.io/How_to_Use_Signals_and_Slots
 * http://doc.qt.io/qt-5/signalsandslots.html
 * http://doc.qt.io/qt-5/qobject.html#Q_OBJECT
@@ -57,11 +60,13 @@ _Objective: Qt memory management_
   _Objective:_
 
 * Pages: ...
+* d00.en.pdf Ass 05
 
 ### Object communicating: Custom Events (P2 | 1,5h)  
   _Objective: Synthetic events and event handling_
 
 * Pages: -> 88
+* d00.en.pdf Ass 05
 
 ### Smart Pointers - QPointer, QScopedPointer (P1 | 1h)
 
@@ -84,6 +89,7 @@ _Objective: Value types vs Identity types_
 _Objective: Meta-Object System, File handling_
 
 * Pages: 129, 92?
+* d00.en.pdf Ass 06
 
 ### Implicitly Shared Custom Type (P2 | 2h)
 
