@@ -7,6 +7,7 @@ _!NB: Page numbers refer to the Qt Essentials Edition Slide Set!_
 _Objective: Being able to build and run a trivial program_
 
 * Pages: 38
+* d00.en.pdf Ass 00
 * http://wiki.qt.io/Basic_Qt_Programming_Tutorial
 * http://wiki.qt.io/Getting_Started_on_the_Commandline
 
@@ -32,6 +33,7 @@ _Objective: Adding, iterating, manipulating data in some containers_
 _Objective: Custom QObjects with properties, enums_
 
 * Pages: ??
+* d00.en.pdf Ass 01
 * http://doc.qt.io/qt-5/qobject.html
 
 ### Parent-Child relationship (P0 | 0,5h)  
