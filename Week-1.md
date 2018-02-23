@@ -57,6 +57,7 @@ _Objective: Qt memory management_
   _Objective: Different to direct connections_
 
 * Pages: ...
+* http://doc.qt.io/qt-5/qt.html#ConnectionType-enum
 
 ### Object communicating: Event Handlers (P1 | 1h)  
   _Objective:_
