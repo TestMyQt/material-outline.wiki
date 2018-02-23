@@ -20,7 +20,7 @@ _Objective: Basic String manipulation_
 * http://doc.qt.io/qt-5/qstring.html
 * http://doc.qt.io/qt-5/qstring.html#QStringLiteral
 
-### 1.02 Item Containers (P2 | 2h)
+### [1.02 Item Containers](https://github.com/TestMyQt/material-outline/wiki/1.02) (P2 | 2h)
 
 _Objective: Adding, iterating, manipulating data in some containers_
 
@@ -28,7 +28,7 @@ _Objective: Adding, iterating, manipulating data in some containers_
 * d00.en.pdf Ass 07
 * http://doc.qt.io/qt-5/containers.html
 
-### 1.03 QObject - Subclassing (P0 | 1h)
+### [1.03 QObject - Subclassing](https://github.com/TestMyQt/material-outline/wiki/1.03) (P0 | 1h)
 
 _Objective: Custom QObjects with properties, enums_
 
@@ -36,7 +36,7 @@ _Objective: Custom QObjects with properties, enums_
 * d00.en.pdf Ass 01
 * http://doc.qt.io/qt-5/qobject.html
 
-### 1.04 Parent-Child relationship (P0 | 0,5h)  
+### [1.04 Parent-Child relationship](https://github.com/TestMyQt/material-outline/wiki/1.04) (P0 | 0,5h)  
 
 _Objective: Qt memory management_
 
@@ -44,7 +44,7 @@ _Objective: Qt memory management_
 * d00.en.pdf Ass 01
 * http://doc.qt.io/qt-5/objecttrees.html
 
-### 1.05 Object communicating: Signals & Slots (P0 | 1h)  
+### [1.05 Object communicating: Signals & Slots](https://github.com/TestMyQt/material-outline/wiki/1.05) (P0 | 1h)  
   _Objective:_
 
 * Pages: 58 ->
@@ -53,13 +53,13 @@ _Objective: Qt memory management_
 * http://doc.qt.io/qt-5/signalsandslots.html
 * http://doc.qt.io/qt-5/qobject.html#Q_OBJECT
 
-### 1.06 Object communicating: Queued Connections (P2 | 1h)  
+### [1.06 Object communicating: Queued Connections](https://github.com/TestMyQt/material-outline/wiki/1.06) (P2 | 1h)  
   _Objective: Different to direct connections_
 
 * Pages: ...
 * http://doc.qt.io/qt-5/qt.html#ConnectionType-enum
 
-### 1.07 Object communicating: Event Handlers (P1 | 1h)  
+### [1.07 Object communicating: Event Handlers](https://github.com/TestMyQt/material-outline/wiki/1.07) (P1 | 1h)  
   _Objective:_
 
 * Pages: ...
@@ -67,7 +67,7 @@ _Objective: Qt memory management_
 * http://doc.qt.io/qt-5/eventsandfilters.html
 * http://doc.qt.io/qt-5/events.html
 
-### 1.08 Object communicating: Custom Events (P2 | 1,5h)  
+### [1.08 Object communicating: Custom Events](https://github.com/TestMyQt/material-outline/wiki/1.08) (P2 | 1,5h)  
   _Objective: Synthetic events and event handling_
 
 * Pages: -> 88
@@ -75,27 +75,27 @@ _Objective: Qt memory management_
 * http://doc.qt.io/qt-5/eventsandfilters.html
 * http://doc.qt.io/qt-5/events.html
 
-### 1.09 Smart Pointers - QPointer, QScopedPointer (P1 | 1h)
+### [1.09 Smart Pointers - QPointer, QScopedPointer](https://github.com/TestMyQt/material-outline/wiki/1.09) (P1 | 1h)
 
 * Pages: 54
 * http://doc.qt.io/qt-5/qpointer.html
 * http://doc.qt.io/qt-5/qscopedpointer.html
 
-### 1.10 Shared Pointers (P2 | 2h)
+### [1.10 Shared Pointers](https://github.com/TestMyQt/material-outline/wiki/1.10) (P2 | 2h)
 
 _Objective: Inter-Thread memory management_
 
 * Pages: 54?
 * http://doc.qt.io/qt-5/qsharedpointer.html
 
-### 1.11 Custom Value Types (P0 | 2h)
+### [1.11 Custom Value Types](https://github.com/TestMyQt/material-outline/wiki/1.11) (P0 | 2h)
 
 _Objective: Value types vs Identity types_
 
 * Pages: 91 ->
 * http://doc.qt.io/qt-5/object.html#qt-objects-identity-vs-value
 
-### 1.12 Streaming (P2 | 2h)
+### [1.12 Streaming](https://github.com/TestMyQt/material-outline/wiki/1.12) (P2 | 2h)
 
 _Objective: Meta-Object System, File handling_
 
@@ -104,7 +104,7 @@ _Objective: Meta-Object System, File handling_
 * http://doc.qt.io/qt-5/qmetaobject.html#details
 * http://doc.qt.io/qt-5/io-functions.html
 
-### 1.13 Implicitly Shared Custom Type (P2 | 2h)
+### [1.13 Implicitly Shared Custom Type](https://github.com/TestMyQt/material-outline/wiki/1.13) (P2 | 2h)
 
 _Objective: Qt value type memory management_
 
