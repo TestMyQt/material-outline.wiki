@@ -64,12 +64,17 @@ _Objective: Qt memory management_
 
 * Pages: ...
 * d00.en.pdf Ass 05
+* http://doc.qt.io/qt-5/eventsandfilters.html
+* http://doc.qt.io/qt-5/events.html
 
 ### Object communicating: Custom Events (P2 | 1,5h)  
   _Objective: Synthetic events and event handling_
 
 * Pages: -> 88
 * d00.en.pdf Ass 05
+* http://doc.qt.io/qt-5/eventsandfilters.html
+* http://doc.qt.io/qt-5/events.html
+
 
 ### Smart Pointers - QPointer, QScopedPointer (P1 | 1h)
 
