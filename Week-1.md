@@ -111,3 +111,4 @@ _Objective: Qt value type memory management_
 
 * Pages: 102, 91->
 * http://doc.qt.io/qt-5/implicit-sharing.html
+* https://stackoverflow.com/questions/47289282/implicit-sharing-for-custom-classes-in-qt
