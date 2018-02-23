@@ -41,6 +41,8 @@ What is Qmake?
 
 * http://doc.qt.io/qt-5/qmake-manual.html
 
+What are shadow builds?
+How does this all work?
 What are .pro files?  
 What is TMC?  
 (What are kits?)  
