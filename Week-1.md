@@ -11,7 +11,7 @@ _Objective: Being able to build and run a trivial program_
 * http://wiki.qt.io/Basic_Qt_Programming_Tutorial
 * http://wiki.qt.io/Getting_Started_on_the_Commandline
 
-### 1.01 QString, QStringLiteral, Value Types (P0 | 1h)
+### [1.01 QString, QStringLiteral, Value Types](https://github.com/TestMyQt/material-outline/wiki/1.01) (P0 | 1h)
 
 _Objective: Basic String manipulation_
 
