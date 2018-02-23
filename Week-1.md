@@ -79,18 +79,22 @@ _Objective: Qt memory management_
 ### Smart Pointers - QPointer, QScopedPointer (P1 | 1h)
 
 * Pages: 54
+* http://doc.qt.io/qt-5/qpointer.html
+* http://doc.qt.io/qt-5/qscopedpointer.html
 
 ### Shared Pointers (P2 | 2h)
 
 _Objective: Inter-Thread memory management_
 
 * Pages: 54?
+* http://doc.qt.io/qt-5/qsharedpointer.html
 
 ### Custom Value Types (P0 | 2h)
 
 _Objective: Value types vs Identity types_
 
 * Pages: 91 ->
+* http://doc.qt.io/qt-5/object.html#qt-objects-identity-vs-value
 
 ### Streaming (P2 | 2h)
 
