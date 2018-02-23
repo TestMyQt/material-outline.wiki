@@ -15,6 +15,9 @@ _Objective: Being able to build and run a trivial program_
 _Objective: Basic String manipulation_
 
 * Pages: 113-123, 90-108
+* http://doc.qt.io/qt-5/qstring.html
+* http://doc.qt.io/qt-5/qstring.html#QStringLiteral
+* 
 
 ### Item Containers (P2 | 2h)
 
