@@ -45,6 +45,7 @@ _Objective: Qt memory management_
 
 * Pages: 58 ->
 * http://wiki.qt.io/How_to_Use_Signals_and_Slots
+* http://doc.qt.io/qt-5/qobject.html#Q_OBJECT
 
 ### Object communicating: Queued Connections (P2 | 1h)  
   _Objective: Different to direct connections_
