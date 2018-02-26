@@ -79,6 +79,7 @@ _Objective: Qt memory management_
 * http://doc.qt.io/qt-5/events.html
 
 ### [1.09 Smart Pointers - QPointer, QScopedPointer](https://github.com/TestMyQt/material-outline/wiki/1.09) (P1 | 1h)
+  _Objective:_
 
 * Pages: 54
 * http://doc.qt.io/qt-5/qpointer.html
