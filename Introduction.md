@@ -109,7 +109,7 @@ Where do I find the right help for my particular issue?
 * Problems/difficulties in making the course tools work before proceeding into Week 1 (WE WANT TO PREVENT AS MUCH AS POSSIBLE OF THIS INSTANCE OF A PROBLEM)
 
 _Here we will list all the possible contact channels a student may need with possible problems regarding the course.  
-We will also introduce pastebin as we are planning on using pastebin as a mean of displaying your code to peers when asking for help._
+We will also introduce pastebin as we are planning on using pastebin as a means of displaying your code to peers when asking for help._
 
 _The general idea is that the course would have a contact channel where students enrolled on the course can ask for help.  
 Pastebin functionality should be implemented in a manner so that a student can copy their code and easily present it on messenger/telegram/irc). Which contact channel the course will be using needs to be figured out at some point._
