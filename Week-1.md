@@ -37,6 +37,7 @@ _Objective: Custom QObjects with properties, enums_
 * http://doc.qt.io/qt-5/qobject.html
 * http://doc.qt.io/qt-5/qobject.html#Q_OBJECT
 * http://doc.qt.io/qt-5/qobject.html#Q_ENUM
+* http://doc.qt.io/qt-5/properties.html
 
 ### [1.04 Parent-Child relationship](https://github.com/TestMyQt/material-outline/wiki/1.04) (P0 | 0,5h)  
 
