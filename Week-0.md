@@ -33,6 +33,14 @@ How do I get credit for this course after completing it?
 
 ### Course tools
 
+What is the Qt Core?
+
+* http://doc.qt.io/qt-5/qtcore-index.html
+
+What is the Qt Namespace?
+
+* http://doc.qt.io/qt-5/qt.html
+
 What is Qt Creator?  
 
 * http://doc.qt.io/qtcreator/index.html
@@ -111,5 +119,9 @@ _(Do we include the contact channels from "Finding the answers" slide from Qt Es
 ### F.A.Q
 
 TBA
+
+### Useful reference material
+
+_It seems like links such as the namespace page (http://doc.qt.io/qt-5/qt.html) could be useful to put together in a more or less exhaustive list that would be easy for the student to refer to when needed?_
 
 
