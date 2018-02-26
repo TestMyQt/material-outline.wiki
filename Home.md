@@ -1,6 +1,6 @@
 Here are our plans and outlines for the Qt Mooc course materials.
 
-[Introduction](https://github.com/TestMyQt/material-outline/wiki/Week-0) - Introduction to the course 
+[Introduction](https://github.com/TestMyQt/material-outline/wiki/Introduction) - Introduction to the course 
 * Everything required for starting the course
 * Workspace setup
 * Documentation
