@@ -104,6 +104,7 @@ _Objective: Value types vs Identity types_
 
 * Pages: 91 ->
 * http://doc.qt.io/qt-5/object.html#qt-objects-identity-vs-value
+* http://doc.qt.io/qt-5/custom-types.html
 
 ### [1.12 Streaming](https://github.com/TestMyQt/material-outline/wiki/1.12) (P2 | 2h)
 
