@@ -15,6 +15,7 @@ _Objective: Being able to build and run a trivial program_
 * d00.en.pdf Ass 00
 * http://wiki.qt.io/Basic_Qt_Programming_Tutorial
 * http://wiki.qt.io/Getting_Started_on_the_Commandline
+* http://doc.qt.io/qt-5/qdebug.html
 
 ### [1.01 QString, QStringLiteral, Value Types](https://github.com/TestMyQt/material-outline/wiki/1.01) (P0 | 1h)
 
