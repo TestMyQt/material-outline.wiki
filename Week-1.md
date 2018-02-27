@@ -3,7 +3,7 @@
 _!NB: Page numbers refer to the Qt Essentials Edition Slide Set!_
 
 _This page contains all of the suggested topics of interest for the course week.  
-Each topic title will link to the related page on which the course material for said topic is being worked on.  
+Each topic title will link to the related page (in this Wiki) on which the course material for said topic is being worked on.  
 The topic title also includes the suggested priority (0 = high, 1 = medium, 2 = low) and suggested amount of work the student will use on each topic (this may also be seen as a relative amount of hours spent on topics compared to other topics of the week).  
 On this page under each topic is also included the learning objectives planned as well as relevant material and links which may be of use for writing material and working on exercises related to each topic._
 
