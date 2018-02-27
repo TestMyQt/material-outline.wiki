@@ -1,4 +1,7 @@
-Here are our plans and outlines for the Qt Mooc course materials.
+Here are our plans and outlines for the Qt Mooc course materials.  
+
+_Please be aware that the side bar is rather useless due to the large amount of pages included.  
+Relevant navigation links have been included on pages where they have been seen as necessary inclusions._
 
 [Introduction](https://github.com/TestMyQt/material-outline/wiki/Introduction) - Introduction to the course 
 * Everything required for starting the course
