@@ -7,9 +7,9 @@ Each topic title will link to the related page (in this Wiki) on which the cours
 The topic title also includes the suggested priority (0 = high, 1 = medium, 2 = low) and suggested amount of work the student will use on each topic (this may also be seen as a relative amount of hours/time spent on topics compared to other topics of the week).  
 On this page under each topic is also included the learning objectives planned as well as relevant material and links which may be of use for writing material and working on exercises related to each topic._
 
-### [1.00 QDebug - Hello World](https://github.com/TestMyQt/material-outline/wiki/1.00) (P0 | 0,5h)  
+### [1.00 Creating and debugging Qt projects](https://github.com/TestMyQt/material-outline/wiki/1.00) (P0 | 0,5h)  
 
-_Objective: Being able to build and run a trivial program_
+_Objective: Being able to build, debug and run a trivial Qt project_
 
 * Pages: 38
 * d00.en.pdf Ass 00
