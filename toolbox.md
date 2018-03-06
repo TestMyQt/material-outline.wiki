@@ -4,13 +4,14 @@
 
 ### Weeks
 
+[Week 0](https://github.com/TestMyQt/material-outline/wiki/Introduction) |
 [Week 1](https://github.com/TestMyQt/material-outline/wiki/Week-1) |
 [Week 2](https://github.com/TestMyQt/material-outline/wiki/Week-2) |
 [Week 3](https://github.com/TestMyQt/material-outline/wiki/Week-3) |
 [Week 4](https://github.com/TestMyQt/material-outline/wiki/Week-4) |
 [Week 5](https://github.com/TestMyQt/material-outline/wiki/Week-5) |
 [Week 6](https://github.com/TestMyQt/material-outline/wiki/Week-6) |
-[Week 7](https://github.com/TestMyQt/material-outline/wiki/Week-7) |
+[Week 7](https://github.com/TestMyQt/material-outline/wiki/Week-7) 
 
 ### Templates
 
