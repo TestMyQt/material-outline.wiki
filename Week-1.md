@@ -17,7 +17,7 @@ _Objective: Being able to build, debug and run a trivial Qt project_
 * http://wiki.qt.io/Getting_Started_on_the_Commandline
 * http://doc.qt.io/qt-5/qdebug.html
 
-### [1.01 QString, QStringLiteral, Value Types](https://github.com/TestMyQt/material-outline/wiki/1.01) (P0 | 1h)
+### [1.01 QString, QStringLiteral, Value Types](https://github.com/TestMyQt/material-outline/wiki/1.01) (P0 | 2h)
 
 _Objective: Basic String manipulation_
 
@@ -34,11 +34,11 @@ _Objective: Adding, iterating, manipulating data in some containers_
 * d00.en.pdf Ass 07
 * http://doc.qt.io/qt-5/containers.html
 
-### [1.03 QObject - Subclassing](https://github.com/TestMyQt/material-outline/wiki/1.03) (P0 | 1h)
+### [1.03 QObject - Subclassing](https://github.com/TestMyQt/material-outline/wiki/1.03) (P0 | 2h)
 
 _Objective: Custom QObjects with properties, enums_
 
-* Pages: ??
+* Pages: 91->, ??
 * d00.en.pdf Ass 01
 * http://doc.qt.io/qt-5/qobject.html
 * http://doc.qt.io/qt-5/qobject.html#Q_OBJECT
@@ -98,15 +98,7 @@ _Objective: Inter-Thread memory management_
 * Pages: 54?
 * http://doc.qt.io/qt-5/qsharedpointer.html
 
-### [1.11 Custom Value Types](https://github.com/TestMyQt/material-outline/wiki/1.11) (P0 | 2h)
-
-_Objective: Value types vs Identity types_
-
-* Pages: 91 ->
-* http://doc.qt.io/qt-5/object.html#qt-objects-identity-vs-value
-* http://doc.qt.io/qt-5/custom-types.html
-
-### [1.12 Streaming](https://github.com/TestMyQt/material-outline/wiki/1.12) (P2 | 2h)
+### [1.11 Streaming](https://github.com/TestMyQt/material-outline/wiki/1.11) (P2 | 2h)
 
 _Objective: Meta-Object System, File handling_
 
@@ -115,7 +107,7 @@ _Objective: Meta-Object System, File handling_
 * http://doc.qt.io/qt-5/qmetaobject.html#details
 * http://doc.qt.io/qt-5/io-functions.html
 
-### [1.13 Implicitly Shared Custom Type](https://github.com/TestMyQt/material-outline/wiki/1.13) (P2 | 2h)
+### [1.12 Implicitly Shared Custom Type](https://github.com/TestMyQt/material-outline/wiki/1.12) (P2 | 2h)
 
 _Objective: Qt value type memory management_
 
