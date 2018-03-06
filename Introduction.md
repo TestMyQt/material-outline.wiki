@@ -114,7 +114,7 @@ We will also introduce pastebin as we are planning on using pastebin as a means 
 _The general idea is that the course would have a contact channel where students enrolled on the course can ask for help.  
 Pastebin functionality should be implemented in a manner so that a student can copy their code and easily present it on messenger/telegram/irc). Which contact channel the course will be using needs to be figured out at some point._
 
-_E: There was discussion of adding a segment where we explain explicitly that sometimes it may be helpful for the student who does not understand where things go wrong to go check on our tests and see what the tests are testing so that they would be able to figure out where their code is going wrong._
+_E: There was discussion of adding a segment where we explain explicitly that sometimes it may be helpful for the student who does not understand where things go wrong to go check on our tests and see what the tests are testing so that they would be able to figure out where their code is going wrong. This of course should be seen as a last resort alternative for edge cases or cases where the tests themselves may be faulty._
 
 _(Do we include the contact channels from "Finding the answers" slide from Qt Essentials slide set?)_
 
