@@ -3,6 +3,7 @@
 ### Templates
 
 [Topic template page](https://github.com/TestMyQt/material-outline/wiki/Topic-template-page)
+[Week template page](https://github.com/TestMyQt/material-outline/wiki/Week-template-page)
 
 ### Pretty important links that contain a ton of stuff that can be useful for different purposes
 
