@@ -26,5 +26,6 @@ http://doc.qt.io/qt-5/qmake-manual.html
 http://doc.qt.io/qt-5/qtcore-index.html  
 http://doc.qt.io/qt-5/qt.html  
 http://doc.qt.io/qt-5/qtglobal.html  
+http://doc.qt.io/qt-5/qtmodules.html 
 
 ![muh dawg](https://i.imgur.com/YKbau58.jpg)
