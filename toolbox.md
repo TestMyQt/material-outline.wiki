@@ -28,4 +28,7 @@ http://doc.qt.io/qt-5/qt.html
 http://doc.qt.io/qt-5/qtglobal.html  
 http://doc.qt.io/qt-5/qtmodules.html 
 
+### Pretty important dog 
+
+![muh study](https://i.imgur.com/nvoGRF1.jpg)
 ![muh dawg](https://i.imgur.com/YKbau58.jpg)
