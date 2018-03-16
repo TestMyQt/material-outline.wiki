@@ -33,25 +33,10 @@ How do I get credit for this course after completing it?
 
 ### Course tools
 
-What is the Qt Core?
-
-* http://doc.qt.io/qt-5/qtcore-index.html
-
-What is the Qt Namespace?
-
-* http://doc.qt.io/qt-5/qt.html
-
 What is Qt Creator?  
 
 * http://doc.qt.io/qtcreator/index.html
 
-What is Qmake?
-
-* http://doc.qt.io/qt-5/qmake-manual.html
-
-What are shadow builds?
-How does this all work?
-What are .pro files?  
 What is TMC?  
 (What are kits?)  
 Where can I find the course material?  
@@ -93,9 +78,6 @@ Why adhere to coding conventions?
 * https://wiki.qt.io/Qt_Coding_Style
 * https://wiki.qt.io/Coding_Conventions
 
-How do I use includes?  
-How do logging messages and alerts work?
-
 ### Course contact channels
 
 How do I get help during the course?  
@@ -126,4 +108,30 @@ TBA
 
 _It seems like links such as the namespace page (http://doc.qt.io/qt-5/qt.html) could be useful to put together in a more or less exhaustive list that would be easy for the student to refer to when needed?_
 
+### Topics that were deleted or moved into other pages:
+
+What is the Qt Core?
+
+* http://doc.qt.io/qt-5/qtcore-index.html
+* -> 1.00
+
+What is the Qt Namespace?
+
+* http://doc.qt.io/qt-5/qt.html
+* -> 1.00
+
+What is Qmake?
+
+* http://doc.qt.io/qt-5/qmake-manual.html
+* -> 1.00
+
+What are shadow builds?  
+How does this all work?  
+What are .pro files?  
+
+How do I use includes?  
+How do logging messages and alerts work?
+
+
+-> 1.00
 
