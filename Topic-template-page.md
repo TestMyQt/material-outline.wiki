@@ -1,4 +1,4 @@
-## TOPIC
+# TOPIC
 
 _[Explanation of the contents of a topic page @ Week 1 Topic 1](https://github.com/TestMyQt/material-outline/wiki/1.00)_  
 
@@ -21,7 +21,7 @@ _Objective: OBJECTIVE_
 
 ***
 
-### Course material content
+## Course material content
 
 
 ***
