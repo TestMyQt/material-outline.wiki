@@ -1,6 +1,6 @@
 # TOPIC
 
-_[Explanation of the contents of a topic page @ Week 1 Topic 1](https://github.com/TestMyQt/material-outline/wiki/1.00)_  
+_[Explanation of the contents of a topic page @ Topic reference page](https://github.com/TestMyQt/material-outline/wiki/Topic-reference-page)_  
 
 # EDIT THIS TWICE (LINK TEXT AND LINK) BEFORE COPYPASTING THIS INTO EVERY SINGLE TOPIC OF A WEEK
 _[Back to Week NUMBER](https://github.com/TestMyQt/material-outline/wiki/Week-NUMBER)_
@@ -22,6 +22,8 @@ _Objective: OBJECTIVE_
 ***
 
 ## Course material content
+
+## Instructions and description for the exercise of the topic
 
 
 ***
