@@ -60,37 +60,33 @@ _Objective: What is a global object_
 
 * Pages: ??
 
-### [2.12 Property Scope](https://github.com/TestMyQt/material-outline/wiki/2.12) (P0 | 2h)
-
-_Objective: Property visibility rules_
-
-* Pages: 105-106
-
-### [2.13 Behaviour](https://github.com/TestMyQt/material-outline/wiki/2.13) (P1 | 1h)
+### [2.12 Behaviour](https://github.com/TestMyQt/material-outline/wiki/2.12) (P1 | 1h)
 
 _Objective: Basic animation_
 
 * Pages: 159
 
-### [2.14 Nested Animations](https://github.com/TestMyQt/material-outline/wiki/2.14) (P1 | 2h)
+### [2.13 Nested Animations](https://github.com/TestMyQt/material-outline/wiki/2.13) (P1 | 2h)
 
 _Objective: More complicated animation_
 
 * Pages: 163-174
 
-### [2.15 State Machines](https://github.com/TestMyQt/material-outline/wiki/2.15) (P1 | 2h)
+### [2.14 State Machines](https://github.com/TestMyQt/material-outline/wiki/2.14) (P1 | 2h)
 
-_Objective: Fluid UI_
+_Objective: Fluid UI with state machines_
 
 * Pages: 125-133
 
-### [2.16 Graphics Effects](https://github.com/TestMyQt/material-outline/wiki/2.16) (P2 | 1h)
+### [2.15 Graphics Effects](https://github.com/TestMyQt/material-outline/wiki/2.15) (P2 | 1h)
 
 _Objective: Basic ready-made eye candy_
 
 * Pages: 336?
 
-### [2.17 Basic Particle System: Emitter, Particle](https://github.com/TestMyQt/material-outline/wiki/2.17) (P2 | 3h)
+### [2.16 Basic Particle System: Emitter, Particle](https://github.com/TestMyQt/material-outline/wiki/2.16) (P2 | 3h)
 
 * Pages: 343 ->
+
+
 
