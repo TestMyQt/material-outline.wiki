@@ -13,9 +13,10 @@
 [Week 6](https://github.com/TestMyQt/material-outline/wiki/Week-6) |
 [Week 7](https://github.com/TestMyQt/material-outline/wiki/Week-7) 
 
-### Templates
+### Wiki templates and references
 
 [Topic template page](https://github.com/TestMyQt/material-outline/wiki/Topic-template-page)  
+[Topic reference page](https://github.com/TestMyQt/material-outline/wiki/Topic-reference-page)
 
 ### Pretty important links that contain a ton of stuff that can be useful for different purposes
 
