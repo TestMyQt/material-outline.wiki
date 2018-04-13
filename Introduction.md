@@ -39,7 +39,24 @@ What is Qt Creator?
 
 What is TMC?  
 (What are kits?)  
+
+
+***
+
 Where can I find the course material?  
+
+On this site we have included the course material and relevant exercises. We follow the format of course weeks, each week of the course revolving around a bigger topic. There are six course weeks in total These weekly topics include a number of subtopics and assignments attached to said subtopics.
+
+We will include some relevant reference materials per week, this will mainly consist of links to Qt documentation and/or Wiki pages.
+
+We recommend you to use the QMLBook as your course reference book, should you wish to use one. It contains relevant topics to this course and will provide with a second perspective to learning about getting the most out of developing with Qt. You can find the QMLBook here:
+
+https://qmlbook.github.io/index.html  
+
+
+***
+
+
 Where can I find the course exercises?  
 Where can I find documentation?  
 
