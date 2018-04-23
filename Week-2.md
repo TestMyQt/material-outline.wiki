@@ -48,7 +48,7 @@ _Objective: How to create good, re-usable components_
 
 * Pages: 99-> ?
 
-### [2.10 Container Controls](https://github.com/TestMyQt/material-outline/wiki/2.10) (P0 | 1h)
+### [2.10 Qt Quick Controls](https://github.com/TestMyQt/material-outline/wiki/2.10) (P0 | 1h)
 
 _Objective: Quick controls_
 
