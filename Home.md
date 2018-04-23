@@ -23,6 +23,7 @@ Relevant navigation links have been included on pages where they have been seen 
 * Short basic assignments that account for 50%ish of the assignments of the week 
 * Part 1/3 of a bigger assignment completed step by step trough implementing the required topics of learning from Week 2.   
   Parts 2 and 3 will be completed during weeks 3 and 4.
+* 8/17
 
 [Week 3](https://github.com/TestMyQt/material-outline/wiki/Week-3) - Data-centric Apps  
 * Manipulating and presenting data using QML
