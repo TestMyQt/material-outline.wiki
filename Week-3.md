@@ -2,7 +2,7 @@
 
 _!NB: Page numbers refer to the Qt QML Edition Slide Set!_
 
-### [3.00 List model manipulation](https://github.com/TestMyQt/material-outline/wiki/3.00) (P0 | 2h)
+### [3.00 Introduction to QML model/view framework](https://github.com/TestMyQt/material-outline/wiki/3.00) (P0 | 2h)
 
 _Objective: Basic QML model and JS manipulation_
 
