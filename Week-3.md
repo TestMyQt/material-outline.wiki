@@ -32,7 +32,7 @@ _Objective: Model/View framework basics_
 
 * Pages: ??
 
-### [3.05 Custom Table Model](https://github.com/TestMyQt/material-outline/wiki/3.05) (P1 | 3h)
+### [3.05 Custom Model](https://github.com/TestMyQt/material-outline/wiki/3.05) (P1 | 3h)
 
 _Objective: Advanced Model/View_
 
