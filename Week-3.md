@@ -42,9 +42,9 @@ _Objective: Advanced Model/View_
 
 * Pages: 193-194?
 
-### [3.07 Grid vs TableView](https://github.com/TestMyQt/material-outline/wiki/3.07) (P0 | 1h)
+### [3.07 Views](https://github.com/TestMyQt/material-outline/wiki/3.07) (P0 | 1h)
 
-_Objective: Use Cases_
+_Objective: How to use QML Views_
 
 * Pages: ??
 
