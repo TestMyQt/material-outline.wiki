@@ -26,15 +26,16 @@ _Objective: List vs Tree_
 
 * Pages: 204-217
 
-### [3.04 Basic Delegate](https://github.com/TestMyQt/material-outline/wiki/3.04) (P0 | 1h)
-
-* Pages: 193-194?
-
-### [3.05 Views](https://github.com/TestMyQt/material-outline/wiki/3.05) (P0 | 1h)
+### [3.04 Views](https://github.com/TestMyQt/material-outline/wiki/3.05) (P0 | 1h)
 
 _Objective: How to use QML Views_
 
 * Pages: ??
+
+
+### [3.05 Basic Delegate](https://github.com/TestMyQt/material-outline/wiki/3.04) (P0 | 1h)
+
+* Pages: 193-194?
 
 ### [3.06 Dynamic Delegate - Loader](https://github.com/TestMyQt/material-outline/wiki/3.06) (P0 | 2h)
 
