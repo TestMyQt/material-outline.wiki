@@ -32,7 +32,9 @@ _Objective: List vs Tree_
 
 * Pages: 204-217
 
-### [4.09 Custom Painted Items](https://github.com/TestMyQt/material-outline/wiki/4.09) (P1 | 3h)
+### [4.08 Custom Painted Items](https://github.com/TestMyQt/material-outline/wiki/4.08) (P1 | 3h)
+
+### [4.09 Shapes](https://github.com/TestMyQt/material-outline/wiki/4.09) (?? | ??)
 
 ### [4.10 Scene Graph Item](https://github.com/TestMyQt/material-outline/wiki/4.10) (P1 | 3h)
 
