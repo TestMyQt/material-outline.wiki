@@ -14,39 +14,26 @@ _Objective: XML parsing in QML_
 
 * Pages: 220-224
 
-### [3.02 Hierarchical Models](https://github.com/TestMyQt/material-outline/wiki/3.02) (P1 | 3h)
-
-_Objective: Tree model_
-
-* Pages: 201
-
-### [3.03 ListView vs TreeView](https://github.com/TestMyQt/material-outline/wiki/3.03) (P0 | 2h)
-
-_Objective: List vs Tree_
-
-* Pages: 204-217
-
-### [3.04 Views](https://github.com/TestMyQt/material-outline/wiki/3.05) (P0 | 1h)
+### [3.02 Views](https://github.com/TestMyQt/material-outline/wiki/3.02) (P0 | 1h)
 
 _Objective: How to use QML Views_
 
 * Pages: ??
 
-
-### [3.05 Basic Delegate](https://github.com/TestMyQt/material-outline/wiki/3.04) (P0 | 1h)
+### [3.03 Basic Delegate](https://github.com/TestMyQt/material-outline/wiki/3.03) (P0 | 1h)
 
 * Pages: 193-194?
 
-### [3.06 Dynamic Delegate - Loader](https://github.com/TestMyQt/material-outline/wiki/3.06) (P0 | 2h)
+### [3.04 Dynamic Delegate - Loader](https://github.com/TestMyQt/material-outline/wiki/3.04) (P0 | 2h)
 
 _Objective: Good delegate implementation_
 
 * Pages: ??
 
-### [3.07 Charts](https://github.com/TestMyQt/material-outline/wiki/3.07) (P1 | 2h)
+### [3.05 Charts](https://github.com/TestMyQt/material-outline/wiki/3.05) (P1 | 2h)
 
 * Pages: ??
 
-### [3.08 Data Visualization](https://github.com/TestMyQt/material-outline/wiki/3.08) (P1 | 2h)
+### [3.06 Data Visualization](https://github.com/TestMyQt/material-outline/wiki/3.06) (P1 | 2h)
 
 * Pages: ??
