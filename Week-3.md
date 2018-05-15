@@ -26,38 +26,26 @@ _Objective: List vs Tree_
 
 * Pages: 204-217
 
-### [3.04 Standard Item Model](https://github.com/TestMyQt/material-outline/wiki/3.04) (P0 | 1h)
-
-_Objective: Model/View framework basics_
-
-* Pages: ??
-
-### [3.05 Custom Model](https://github.com/TestMyQt/material-outline/wiki/3.05) (P1 | 3h)
-
-_Objective: Advanced Model/View_
-
-* Pages: ??
-
-### [3.06 Basic Delegate](https://github.com/TestMyQt/material-outline/wiki/3.06) (P0 | 1h)
+### [3.04 Basic Delegate](https://github.com/TestMyQt/material-outline/wiki/3.04) (P0 | 1h)
 
 * Pages: 193-194?
 
-### [3.07 Views](https://github.com/TestMyQt/material-outline/wiki/3.07) (P0 | 1h)
+### [3.05 Views](https://github.com/TestMyQt/material-outline/wiki/3.05) (P0 | 1h)
 
 _Objective: How to use QML Views_
 
 * Pages: ??
 
-### [3.08 Dynamic Delegate - Loader](https://github.com/TestMyQt/material-outline/wiki/3.08) (P0 | 2h)
+### [3.06 Dynamic Delegate - Loader](https://github.com/TestMyQt/material-outline/wiki/3.06) (P0 | 2h)
 
 _Objective: Good delegate implementation_
 
 * Pages: ??
 
-### [3.09 Charts](https://github.com/TestMyQt/material-outline/wiki/3.09) (P1 | 2h)
+### [3.07 Charts](https://github.com/TestMyQt/material-outline/wiki/3.07) (P1 | 2h)
 
 * Pages: ??
 
-### [3.10 Data Visualization](https://github.com/TestMyQt/material-outline/wiki/3.10) (P1 | 2h)
+### [3.08 Data Visualization](https://github.com/TestMyQt/material-outline/wiki/3.08) (P1 | 2h)
 
 * Pages: ??
