@@ -13,6 +13,7 @@ _Our goal is to present the student with the relevant information for them to be
 What is Qt?  
 
 * https://www.qt.io/what-is-qt/
+* https://wiki.qt.io/About_Qt
 * http://wiki.qt.io/Qt_for_Beginners
 
 What is The Qt Company?  
