@@ -12,17 +12,28 @@ _Our goal is to present the student with the relevant information for them to be
 
 What is Qt?  
 
+Programming should be fast, easy and fun. That’s why Qt has been focusing on improving software development for the last 25 years, and with the amount of applications and devices growing every day, efficiency has become more important than ever.
+
+Qt has everything you need to quickly and cost-effectively design, develop, test, deploy and maintain your software for any project. Focus on creating the best user experiences instead of coding what’s already been coded for you.
+
 * https://www.qt.io/what-is-qt/
+
+Qt provides you with the libraries and tools you need to develop applications to almost any platform you can think of. As Qt is based on C++, you need to bring the compiler for your platform, but luckily every platform we know has a C++ compiler.
+
 * https://wiki.qt.io/About_Qt
 * http://wiki.qt.io/Qt_for_Beginners
 
 What is The Qt Company?  
 
-* https://www1.qt.io/company/
+The Qt Company is the main responsible party for Qt development, productisation and licensing under commercial and open-source licenses. Qt is a C++ based framework of libraries and tools that enables the development of powerful, interactive and cross-platform applications and devices.
+
+* https://www.qt.io/company/
 
 ### This course
 
-What is this course?  
+**What is this course?**
+This course was dreamed up and implemented so that you can also learn the essentials of Qt
+
 Why is this course?  
 Is this a course for beginners?  
 What are the requirements for enrolling in this course?  
