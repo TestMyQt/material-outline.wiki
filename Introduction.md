@@ -32,34 +32,42 @@ The Qt Company is the main responsible party for Qt development, productisation 
 ### This course
 
 **What is this course?**
+
 This course was dreamed up and implemented so that you can also learn the essentials of Qt
 
-**Why is this course?  **
+**Why is this course?**
+
 See previous question.
 
-**Is this a course for beginners?  **
+**Is this a course for beginners?**
+
 Yes, you should be able to get through even if you are a beginner.
 
-**What are the requirements for enrolling in this course?  **
+**What are the requirements for enrolling in this course?**
 
 
-**What do I need to know before enrolling in this course?  **
+**What do I need to know before enrolling in this course?**
+
 A basic understanding of object oriented programming and some C++ are good to have.
 For the QML side you are good if you know a bit of javascript and understand what the word 'declarative' means in UI programming (take a look here: https://en.wikipedia.org/wiki/QML).
 
-**What are the goals of this course?  **
+**What are the goals of this course?**
+
 The goals are that you will have an understanding of how to create an application with Qt and QML. And have an understanding of how the structures provided by Qt and QML are used in programming.
 
-**What is the schedule of this course?  **
+**What is the schedule of this course?**
+
 The course can be completed on your own schedule. However we recommend that you work on the course every week.
 On average each section takes about a week and a half to finish.
 
-**What do I need to do to get credit for completing this course?  **
+**What do I need to do to get credit for completing this course?**
+
 You need to finish XX% of the questions and exercises in the course.
 
 You can get some additional points for answering the review questions at the end of each section.
 
-**How do I get credit for this course after completing it?  **
+**How do I get credit for this course after completing it?**
+
 If you study at the University of Helsinki...
 If you study in the EU ...
 If you study elsewhere in the world ...
