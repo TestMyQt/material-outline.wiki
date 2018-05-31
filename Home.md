@@ -1,6 +1,6 @@
-*[Here are the materials for the Qt Mooc course materials](https://github.com/TestMyQt/material-outline/wiki/toolbox)*
+*[Here are the materials for the Qt Mooc materials](https://github.com/TestMyQt/material-outline/wiki/toolbox)*
 
-**Here are our plans and outlines for the Qt Mooc course materials.**  
+**Here are our plans and outlines for the Qt Mooc materials.**  
 
 _Please be aware that the side bar is rather useless due to the large amount of pages included.  
 Relevant navigation links have been included on pages where they have been seen as necessary inclusions._
