@@ -1,4 +1,4 @@
-_The purpose of this documentation is to familiarize the student with how the Qt Mooc course works.  
+_The purpose of this documentation is to familiarize the student with how the Qt Mooc works.  
 We will introduce the planned workflow as well as the tools and materials of the course.  
 After reading this documentation we expect the student to have correctly set up their working environment (Qt Creator, TMC) (Linux/Windows/Macintosh).    
 We also expect the student to have a sufficient understanding of Qt Coding convention.  
@@ -49,7 +49,7 @@ Yes, you should be able to get through even if you are a beginner.
 **What do I need to know before enrolling in this course?**
 
 A basic understanding of object oriented programming and some C++ are good to have.
-For the QML side you are good if you know a bit of javascript and understand what the word 'declarative' means in UI programming (take a look here: https://en.wikipedia.org/wiki/QML).
+For the QML side you are good if you know a bit of JavaScript and understand what the word 'declarative' means in UI programming (take a look here: https://en.wikipedia.org/wiki/QML).
 
 **What are the goals of this course?**
 
@@ -126,7 +126,7 @@ _The documentation above will need to be updated if/once the client side TMC plu
 
 How do I set up my working environment on my toaster? These instructions aren't helping me out.  
 
-### Working on the Qt MOOC course
+### Working on the Qt MOOC
 
 How do I work on this course?  
 How do I complete assignments?  
@@ -139,6 +139,9 @@ Why adhere to coding conventions?
 ### Course contact channels
 
 How do I get help during the course?  
+
+* #qt-mooc @ freenode and on matrix/riot.im
+
 Where do I find the right help for my particular issue?
 
 * Technical problems with the course assignments
