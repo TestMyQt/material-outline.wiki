@@ -2,6 +2,8 @@ This guide is written to help you get started using the TMC plugin for Qt Creato
 
 ## Setting up the working environment
 
+# NB! After downloading installing Qt Creator, please DO NOT update it during the duration of this BETA course as doing so will cause things to break!
+
 ### Prerequisites for running the TMC Qt Creator plugin are:
 
 1. User has the Qt 5.11 and Qt Creator 4.6.1 IDE installed from the online installer.
