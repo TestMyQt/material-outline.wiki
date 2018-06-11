@@ -15,7 +15,7 @@ Please download [the thing from here PLACEHOLDER LINK](PLACEHOLDER).
 
 ### Linux 
 
-You can download and install Qt Creator 4.6.1 from [qt.io](https://www.qt.io/).
+You can download and install Qt 5.11 and Qt Creator 4.6.1 from [qt.io](https://www.qt.io/).
 
 ### Windows
 
