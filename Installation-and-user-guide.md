@@ -21,11 +21,11 @@ You can download and install Qt 5.11 and Qt Creator 4.6.1 from [qt.io](https://w
 
 ### Windows
 
-TBA
+If you are using Windows and have no means of working on this course using a Linux machine, please contact us ASAP on #qt-mooc @ Freenode
 
 ### Macintosh
 
-TBA
+If you are using Macintosh and have no means of working on this course using a Linux machine, please contact us ASAP on #qt-mooc @ Freenode
 
 ## Getting started
 
