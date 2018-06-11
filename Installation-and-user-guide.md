@@ -1,8 +1,12 @@
 This guide is written to help you get started using the TMC plugin for Qt Creator.
 
-## Setting up the working environment
+# Notifications regarding working environment installation and using the TMC plugin: 
 
-# NB! After downloading and installing Qt Creator, please DO NOT update it during the duration of this BETA course as doing so will cause things to break!
+### 11/06/2018 *NB! After downloading and installing Qt Creator, please DO NOT update it during the duration of this BETA course as doing so will cause things to break!*
+
+### 11/06/2018 *NB! Currently our plugin will overwrite student (your) files on update, so keep that in mind when updating the exercises*
+
+## Setting up the working environment
 
 ### Prerequisites for running the TMC Qt Creator plugin are:
 
