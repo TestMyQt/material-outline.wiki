@@ -4,7 +4,7 @@ This guide is written to help you get started using the TMC plugin for Qt Creato
 
 ### Prerequisites for running the TMC Qt Creator plugin are:
 
-1. User has the Qt Creator 4.6.1 IDE installed from the online installer.
+1. User has the Qt 5.11 and Qt Creator 4.6.1 IDE installed from the online installer.
 2. User has downloaded the TestMyCode plugin for Qt Creator
 
 ### Retrieving the TestMyCode .zip file
