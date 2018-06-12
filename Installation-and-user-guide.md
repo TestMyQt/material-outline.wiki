@@ -2,7 +2,11 @@ This guide is written to help you get started using the TMC plugin for Qt Creato
 
 # Notifications regarding working environment installation and using the TMC plugin: 
 
-### 11/06/2018 *NB! After downloading and installing Qt Creator, please DO NOT update it during the duration of this BETA course as doing so will cause things to break!*
+### 12/06/2018 *NB! If you have issues with SSL during login, please make sure that you have OpenSSL 1.0. On some platforms OpenSSL 1.1 is not compatible*
+
+### 12/06/2018 *NB! 4.6.2 came out so we will be using that since 4.6.1 won't be offered in the installer anymore!*
+
+### 11/06/2018 *NB! After downloading and installing Qt 5.11, please DO NOT update it during the duration of this BETA course as doing so will overwrite our plugin install and will require a reinstall*
 
 ### 11/06/2018 *NB! Currently our plugin will overwrite student (your) files on update, so keep that in mind when updating the exercises*
 
@@ -10,7 +14,7 @@ This guide is written to help you get started using the TMC plugin for Qt Creato
 
 ### Prerequisites for running the TMC Qt Creator plugin are:
 
-1. User has the Qt 5.11 and Qt Creator 4.6.1 IDE installed from the online installer.
+1. User has the Qt 5.11 and Qt Creator 4.6.2 IDE installed from the online installer.
 2. User has downloaded the TestMyCode plugin for Qt Creator
 
 ### Retrieving the TestMyCode .zip file
@@ -21,7 +25,7 @@ Please download [the thing from here PLACEHOLDER LINK](PLACEHOLDER).
 
 ### Linux 
 
-You can download and install Qt 5.11 and Qt Creator 4.6.1 from [qt.io](https://www.qt.io/).
+You can download and install Qt 5.11 and Qt Creator 4.6.2 from [qt.io](https://www.qt.io/).
 
 ### Windows
 
