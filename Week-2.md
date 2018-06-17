@@ -88,7 +88,7 @@ _Objective: Basic ready-made eye candy_
 
 * Pages: 343 ->
 
-### Exercise for Week 2 - Reversi
+### Final Exercise for Part 2 - Reversi
 
 Reversi is a 2-player strategy game, played on board, consisting of 8x8 squares. The game starts with an empty board and players take turns to place 64 discs on the board one at a time. The disks are dark on one site and light on the other. A player places a disk on the board with their assigned colour facing uColours are assign to players. A player places a disk on the board with the player's assigned colour facing up. All disks of the opponent's colour in a straight line and bounded by the disk just placed and another disk of the current player's colour are turned over to the current player's colour. The winner is the player, who has more discs with the player's colour on the board in the end. 
 
