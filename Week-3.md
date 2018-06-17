@@ -38,7 +38,7 @@ _Objective: Good delegate implementation_
 
 * Pages: ??
 
-### Exercise for Week 3 - TV Guide
+### Exercise for Part 3 - TV Guide
 
 Implement a TV guide program. The program should show real TV programs, provided by, for example BB1 or BBC2. Use a horizontal or vertical list to show the channels and another list to show the programs in each channel. Show at least the program name and start time. If the program is clicked on, show additional description or image of the program, if that is available. 
 
