@@ -42,7 +42,7 @@ _Objective: List vs Tree_
 
 * http://wiki.qt.io/How_to_use_QPainter
 
-### Exercise for Week 4 - Gallery Application
+### Exercise for Part 4 - Gallery Application
 
 Implement a gallery application, which allows user to manage images, which are read from any URL. The application should contain several views: one view to show image thumbnails, one to show an image in the larger size, and a view to capture images with a camera. 
 
