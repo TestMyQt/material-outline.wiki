@@ -10,6 +10,8 @@ _Objective: Right way to handle threads_
 
 _Objective: Good practices_
 
+### Inter-Thread Communication (P0 | 1h)
+
 ### JS Workers (P2 | 1h)
 
 _Objective: Worker limitation_
@@ -25,8 +27,6 @@ _Objective: Worker use case_
 ### Container Manipulation with QtConcurrent (P1 | 2h)
 
 ### QRunnable (P1 | 2h)
-
-### Inter-Thread Communication (P0 | 1h)
 
 ### IPC Shared Memory (P2 | 2h)
 
