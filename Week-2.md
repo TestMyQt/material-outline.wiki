@@ -101,5 +101,4 @@ Reversi is a 2-player strategy game, played on board, consisting of 8x8 squares.
 * Use a button to start and pause the game. If the paused game is started, just re-start the game.
 * When the game ends, show a dialog to show the winner, the ratio of dark and light disks, and the game time.
 * Show at least five last game results: winner, disk colour ratio, and time. Add a push button to show the game results.
-* Game results must be persistent. 
 
