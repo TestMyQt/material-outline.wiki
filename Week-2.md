@@ -107,4 +107,5 @@ The game ends, when the board becomes full or neither player can place new discs
 * Add a button to start and another button to pause the game. Measure the game duration. When paused, the game duration time should be paused as well. 
 * Add a button to finish the game in case no more discs can be placed on the board. Let the players decide, when to use it. No logic implementation required. 
 * When the game ends, show a dialog to show the winner, the ratio of dark and light disks, and the game duration.
-* Show at least five previous game results: winner, disc colour ratio, and time. Add a push button to show the game statistics. Either custom buttons or Qt Quick Controls can be used.
+* You may use the JavaScript functions to implement the game logic here. Pay attention to good QML components rather than JS functions, implementing perfect game logic.
+
